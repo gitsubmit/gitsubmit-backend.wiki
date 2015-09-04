@@ -1,4 +1,4 @@
-Welcome to the example-repo wiki!
+Welcome to the GitSubmit repo wiki!
 
 Here is where we can track various piece of knowledge. Here are a few categories:
 
