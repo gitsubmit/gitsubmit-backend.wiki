@@ -33,7 +33,7 @@ GitSubmit is a web-based git hosting tool that provides academic features for pr
  - update user info at _POST_ `api:/<username>/update` {email: &lt;str&gt;}
  - update user password at _POST_ `api:/<username>/update_password/<temp_password_key>` {new_password: &lt;str&gt;}
 1. Users shall be able to see all SSH keys associated with **any account**
- - at `/settings/ssh/` and `api:/<username>/ssh_keys`
+ - at `/settings/ssh_keys/` and `api:/<username>/ssh_keys`
 1. Users shall be able to add an SSH key to their account
  - at _POST_ `api:/<username>/ssh_keys/` {key_name:&lt;str&gt; key_contenst: &lt;str&gt;}
 1. Users shall be able to remove any SSH key associated with only their account
@@ -44,7 +44,7 @@ GitSubmit is a web-based git hosting tool that provides academic features for pr
 ## Class Entity Requirements
 1. Classes shall have unique short_name's (or the text that would go into a URL)
 1. Classes need not have unique long names
-1. Classes shall be viewable at `/classes/<class_name>`
+1. Classes shall be viewable at `/classes/<class_name>/`
 1. "Classes" shall contain a list "Projects"
  - `api:/classes/<class_name>/projects`
 1. Classes shall be owned by one teacher user
@@ -53,8 +53,10 @@ GitSubmit is a web-based git hosting tool that provides academic features for pr
  - `api:/classes/<class_name>/teachers`
 1. "Classes" shall reference and display student users who are "enrolled"
  - `api:/classes/<class_name>/students`
+1. Teachers shall be able to add other teachers as administrators of a class in any amount of classes
+ - _POST_ `api:/classes/<class_name>/teacher` {username: &lt;str&gt;}
 1. Students shall be able to "enroll" in any amount of classes
- - _POST_ `api:/classes/<class_name>/enroll` {username: &lt;username&gt;}
+ - _POST_ `api:/classes/<class_name>/student` {username: &lt;str&gt;}
 1. Classes, when viewed, should show the following information:
  - The owner
  - Any teachers administering the class
@@ -76,8 +78,6 @@ GitSubmit is a web-based git hosting tool that provides academic features for pr
  - Configurable by _POST_ `api:/classes/<class_name>/projects/<project_name>/due_date` {date: &lt;date str&gt;}
 1. Projects shall be owned by one teacher user
  - `api:/classes/<class_name>/projects/<project_name>/owner`
-1. Projects shall be administered by one or more teacher users
- - `api:/classes/<class_name>/projects/<project_name>/teachers`
 1. Projects, when viewed, should show the following information
  - If viewed by any user:
     - Project Name
@@ -120,16 +120,16 @@ GitSubmit is a web-based git hosting tool that provides academic features for pr
 
 ## Professor User Requirements
 1. Professors shall be able to create "classes"
- - at `/classes/create` and _POST_ `api:/<username>/classes/` {class_name: &lt;str&gt;, url_name: &lt;str&gt;, description: &lt;str&gt;}
+ - at `/classes/create/` and _POST_ `api:/classes/` {class_name: &lt;str&gt;, url_name: &lt;str&gt;, description: &lt;str&gt;}
 1. Professors shall be able to create "projects" inside classes they administer
- - at `/classes/<class_name>/projects/create` and _POST_ `api:/<username>/classes/<class_name>/projects/<project_name>/` {project_name: &lt;str&gt;, url_name: &lt;str&gt;, description: &lt;str&gt;, team_based: &lt;bool&gt;, max_members: &lt;int&gt;}
+ - at `/classes/<class_name>/projects/create/` and _POST_ `api:/classes/<class_name>/projects/<project_name>/` {project_name: &lt;str&gt;, url_name: &lt;str&gt;, description: &lt;str&gt;, team_based: &lt;bool&gt;, max_members: &lt;int&gt;, due_date: &lt;str&gt;}
 1. Professors "dashboard" view should comprise of the following:
  - A list of classes they own or administer
  - A list of projects they own or manage
 
 ## Student User Requirements
 1. Students shall be able to enroll in classes
- - _POST_ `api:/classes/<class_name>/enroll` {username: &lt;username&gt;}
+ - _POST_ `api:/classes/<class_name>/student` {username: &lt;username&gt;}
 1. Students shall be able to fork projects from classes they have enrolled in
  - _POST_ `api:/classes/<class_name>/projects/<project_name>/make_submission` {owner: &lt;str&gt;}
 1. Students shall be able to add other contributors to valid projects they own or contribute to
