@@ -72,6 +72,8 @@ GitSubmit is a web-based git hosting tool that provides academic features for pr
 1. The associated git repository should be writable only by administrators
 1. Projects shall be either team-based or individual assignments
  - This shall not be configurable after creation
+1. Projects shall have a due-date
+ - Configurable by _POST_ `api:/classes/<class_name>/projects/<project_name>/due_date` {date: &lt;date str&gt;}
 1. Projects shall be owned by one teacher user
  - `api:/classes/<class_name>/projects/<project_name>/owner`
 1. Projects shall be administered by one or more teacher users
@@ -82,6 +84,8 @@ GitSubmit is a web-based git hosting tool that provides academic features for pr
     - Project Description
     - Parent class (with links)
     - Source Code browser
+ - If viewed by a student enrolled in the parent class
+    - A "Create Submission (fork)" button
  - If viewed by an administrator, all of the above plus:
     - Git URI's (e.g. ssh://gitsubmit.com/&lt;class_name&gt;/&lt;project_name&gt;.git)
 
@@ -112,7 +116,6 @@ GitSubmit is a web-based git hosting tool that provides academic features for pr
     - Parent class (with links)
     - Source Code browser
     - Git URI's (e.g. ssh://gitsubmit.com/&lt;class_name&gt;/&lt;project_name&gt;.git)
- - If viewed
 
 
 ## Professor User Requirements
@@ -123,3 +126,40 @@ GitSubmit is a web-based git hosting tool that provides academic features for pr
 1. Professors "dashboard" view should comprise of the following:
  - A list of classes they own or administer
  - A list of projects they own or manage
+
+## Student User Requirements
+1. Students shall be able to enroll in classes
+ - _POST_ `api:/classes/<class_name>/enroll` {username: &lt;username&gt;}
+1. Students shall be able to fork projects from classes they have enrolled in
+ - _POST_ `api:/classes/<class_name>/projects/<project_name>/make_submission` {owner: &lt;str&gt;}
+1. Students shall be able to add other contributors to valid projects they own or contribute to
+ - _POST_ `api:/<username>/submissions/<submission_name>/contributors/` {username: &lt;str&gt;}
+1. Student "dashboard" view should comprise of the following:
+ - A list of classes they are enrolled in
+ - A list of projects of classes they are enrolled in, arranged by due-date
+ - A list of submissions they are contributors of, arranged by due-date
+
+## Git-server Requirements
+1. Git repositories shall only be accessible via the SSH protocol
+1. Git repositories shall allow users to authenticate with any SSH key registered to their account
+1. Submission repositories shall not accept pushes after their parent project's due date has expired
+1. (extra credit) Submission repositories shall only accept pushes after the due date to the "latework" branch
+
+## Source Code Browser (SCB) Requirements
+1. SCB's shall only be viewable by users who are affiliated with the SCB's parent
+ - For projects: students who are enrolled in parent class, or administering teachers
+ - For submissions: teachers who administer parent class, or contributing students
+1. SCB for any project should be viewable at
+ - `/classes/<class_name>/projects/<project_name>/source/<commit_path>/<filepath>`
+1. SCB for any submissions should be viewable at
+ - `/<username>/submissions/<submission_name>/source/<commit_path>/<filepath>`
+1. SCB's shall be able to show a git-log style list of commits of the currently selected branch
+1. SCB's shall be able to switch between any branches
+1. SCB's shall be able to compare files between two commits (this extends to "branches", which would just be the latest commit)
+1. SCB's shall be able to compare work directories between two commits (extends to branches)
+1. SCB's shall only display unified diffs
+1. (extra credit) SCB's shall also display side-by-side diffs
+
+
+## (extra credit) Submission team-based pull request Requirements
+1. On team-based submission repositories, no pushes shall be accepted to the "master" branch; instead, all changes must come from code-reviewed pull requests
