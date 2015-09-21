@@ -1,4 +1,4 @@
-## API
+# API
 ### POST
 
 `api:/login/` {username: &lt;str&gt;, password: &lt;str&gt;}
@@ -59,7 +59,7 @@
 
 `api:/<username>/submissions/<submission_name>/contributors/<username>`
 
-## Front
+# Front
 `/settings/`
 
 `/settings/ssh_keys/`
