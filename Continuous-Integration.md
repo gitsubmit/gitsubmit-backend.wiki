@@ -2,7 +2,7 @@ We'll use Jenkins CI for automated testing and continuous integration. There are
 
 # Server Info
 
-The server is located at gitsubmit.com. [Jenkins is served from port 5123.](http://gitsubmit.com:5123)
+The server is located at gitsubmit.com. [Jenkins is served from port 5123 of the api subdomain: api.gitsubmit.com:5123.](http://api.gitsubmit.com:5123)
 
 Authentication into Jenkins is based on users on the linux server. First thing to do to get access is have an account made on the server.
 
