@@ -21,7 +21,7 @@ There are a couple of repos under the `gitsubmit` organization:
 ## Back (API)
 
 1. (optional) Turn on any virtualenv
-1. `pip install -r requirements.txt`
+1. `pip install -r requirements.txt` # (for gunicorn)
 1. `/path/to/my/virtualenv/bin/gunicorn --access-logfile my_local_access.log -w 1 -b :5555 app:app &`
 
 Note: `-w 1` means 1 worker thread. Increase at your own risk. `-b :5555` means the api will be served on port 5555.
