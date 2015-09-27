@@ -13,6 +13,8 @@
 
 `api:/<username>/update_password/<temp_password_key>` {new_password: &lt;str&gt;}
 
+`api:/<username>/ssh_keys/` {key_contents: &lt;str&gt;}
+
 ***
 
 `api:/classes/` {class_name: &lt;str&gt;, url_name: &lt;str&gt;, description: &lt;str&gt;}
