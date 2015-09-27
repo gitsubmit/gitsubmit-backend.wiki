@@ -12,4 +12,16 @@ There are a couple of repos under the `gitsubmit` organization:
 - `gitsubmit/gitsubmit.github.io`: this contains all the front end angular code and assets served via Github.
 - `gitsubmit/materialize`: for customizing the materialize framework, such as changing the sass modules or primary/secondary colors. This repo is included in `gitsubmit/gitsubmit.github.io` as a submodule.
 
+# Running local instances of servers
 
+## Front
+
+(todo: add this info)
+
+## Back (API)
+
+1. (optional) Turn on any virtualenv
+1. `pip install -r requirements.txt`
+1. `/path/to/my/virtualenv/bin/gunicorn --access-logfile my_local_access.log -w 1 -b :5555 app:app &`
+
+Note: `-w 1` means 1 worker thread. Increase at your own risk. `-b :5555` means the api will be served on port 5555.
