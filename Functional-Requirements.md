@@ -35,9 +35,9 @@ GitSubmit is a web-based git hosting tool that provides academic features for pr
 1. Users shall be able to see all SSH keys associated with **any account**
  - at `/settings/ssh_keys/` and `api:/<username>/ssh_keys`
 1. Users shall be able to add an SSH key to their account
- - at _POST_ `api:/<username>/ssh_keys/` {key_name:&lt;str&gt; key_contenst: &lt;str&gt;}
+ - at _POST_ `api:/<username>/ssh_keys/` {key_contents: &lt;str&gt;}
 1. Users shall be able to remove any SSH key associated with only their account
- - at _DELETE_ `api:/<username>/ssh_keys/<sshkey_name>/`
+ - at _DELETE_ `api:/<username>/ssh_keys/<sshkey_hexstring>/`
 1. (extra credit) Users shall be able to associate their account with a gravatar profile
 1. (extra credit) After logging in from a redirect, users will be redirected to the page they originally tried to access
 
