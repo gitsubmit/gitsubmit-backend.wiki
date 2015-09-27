@@ -16,7 +16,10 @@ There are a couple of repos under the `gitsubmit` organization:
 
 ## Front
 
-(todo: add this info)
+1. clone the frontend repo
+1. `cd path/to/frontend/repo` (index.html should be in the cwd)
+1. `python -m SimpleHTTPServer`
+1. Load localhost:8000 in a browser
 
 ## Back (API)
 
