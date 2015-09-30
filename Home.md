@@ -36,13 +36,13 @@ Note: `-w 1` means 1 worker thread. Increase at your own risk. `-b :5555` means 
 ```
 python -m SimpleHTTPServer 
 ```
-then open the browser at `localhost:8000`
+then open the browser at `http://localhost:8000`
 
 - If you have Python 3, run:
 ```
 python -m http.server
 ```
-then open the browser at `localhost:8000`
+then open the browser at `http://localhost:8000`
 
 (notes:
 - the Python version can be found when you launch the interactive `python` in command line or IDLE
