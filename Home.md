@@ -27,3 +27,23 @@ There are a couple of repos under the `gitsubmit` organization:
 1. `/path/to/my/virtualenv/bin/gunicorn --access-logfile my_local_access.log -w 1 -b :5555 app:app &`
 
 Note: `-w 1` means 1 worker thread. Increase at your own risk. `-b :5555` means the api will be served on port 5555.
+
+# Serve/view the front end on localhost
+1. Open a terminal to the root of the `gitsubmit.github.io` folder (you can see `index.html`, `assets`, `README.md` and others)
+2. Serve the static files from this folder via a web server.
+
+- If you have Python 2, run:
+```
+python -m SimpleHTTPServer 
+```
+then open the browser at `localhost:8000`
+
+- If you have Python 3, run:
+```
+python -m http.server
+```
+then open the browser at `localhost:8000`
+
+(notes:
+- the Python version can be found when you launch the interactive `python` in command line or IDLE
+- port number can be specified as an argument to the command e.g. `python -m SimpleHTTPServer 9001` or `python3 -m http.server 8005`; default port is 8000)
