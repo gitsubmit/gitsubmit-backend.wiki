@@ -76,7 +76,11 @@ Costs for this project are negligible, but follow:
 
 ## 11. Sources
 
+[1] https://education.github.com/guide/assignments
+
 ## 12. Evaluation
+
+The development of GitSubmit will only be considered successful if the tool itself is functionally usable at the end of development.
 
 GitSubmit will be considered a successful project if the concept of providing academic features around the tool git, which is created for the corporate world, can be proven and usable. The highest form of success would be convincing major platforms such as GitHub Education and Atlassian that these features are worth implementing. However, another good measure of success would be having a small class utilize the tool for it's management of class projects and assignments.
 
