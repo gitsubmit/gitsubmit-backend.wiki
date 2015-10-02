@@ -12,7 +12,17 @@ GitSubmit provides a solution for tracking and submitting source code that relat
 
 ## 0. Executive Summary
 
-## 1. Introduction
+GitSubmit aims to solve the problem that Computer Science undergrad students often manage to graduate without ever having been exposed to source control tools or concepts. Most available options currently solve the issue of source control in business environments, and therefore have little or no motivation to modify their platforms in order to support education environments. These options include: 
+
+- GitHub
+- GitLab
+- BitBucket (Stash)
+- GitBlit
+- Kallithea
+
+Many of these solutions are wonderful implementations of a git frontend, but completely fail to support any sort of academic use cases. Despite the existence of GitHub's Education "platform," they still only  
+
+## 1. Introduction (merge into previous)
 
 ## 2. Discussion
 
@@ -43,6 +53,8 @@ GitSubmit will be built using Python, which requires no specialized software.
 
 ## 4. Key Roles
 
+
+
 ## 5. Communication Plan
 
 ### Code Management
@@ -60,6 +72,10 @@ Members shall divide tasks in each milestone every week during the team meeting.
 Members shall attempt to limit digital communication to a single Slack channel. This makes communication easily organized and searchable by all members.
 
 ## 6. Risk Analysis/Contingency Plan
+
+Because of the team style, it will be simpler for the team to react in the event of something going wrong. For example, if a team member becomes unable to contribute, the other team members would simply reassign their tickets during the division of tickets each week.
+
+[more stuff about this] 
 
 ## 7. Costs
 
