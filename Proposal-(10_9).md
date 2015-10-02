@@ -3,7 +3,10 @@ Title: GitSubmit
 
 Team Members: [Add yourself here]
 
-Abstract (max 150 words, what why, how, so what)
+Abstract:
+Students often make it through their entire 4 years of undergrad CS without learning how to use source control tools. One possible reason this happens is that the workflow that comes with available revision control tools and platforms do not mesh well with the workflow of academia: professors need ways to keep students accountable that don’t fit into the corporate world and use cases.
+
+GitSubmit provides a solution for tracking and submitting source code that relates to school projects and assignments. GitSubmit provides many of the functions that exist in other platforms such as GitHub, GitLab and BitBucket, but with a focus on academic use cases, such as supporting deadlines and in-line source code grade feedback, all while teach students how to use Source Control technologies they will use every day in their professions.
 
 ## Table of Contents Here
 
@@ -15,13 +18,55 @@ Abstract (max 150 words, what why, how, so what)
 
 ## 3. Resources
 
+GitSubmit will utilize the following resources:
+
+### People
+
+Four team members:
+(list)
+
+### Development machines
+
+Members will use their personal machines for the development of GitSubmit.
+
+### Computing
+
+GitSubmit will be "hosted" on a Digital Ocean droplet, with 1GB of memory and 30GB SSD Disk.
+
+GitSubmit static resources will be served from GitHub pages.
+
+GitSubmit will reside at the domain "gitsubmit.com" which will be purchased from name.com .
+
+### Software
+
+GitSubmit will be built using Python, which requires no specialized software.
+
 ## 4. Key Roles
 
 ## 5. Communication Plan
 
+### Code Management
+
+All code shall be "hosted" in GitHub repositories.
+
+### Task management
+
+Tasks shall be defined as GitHub issues in the https://github.com/gitsubmit/gitsubmit-backend repository. They shall be organized into containers of "milestones," and inherit those milestones' due dates. Tickets shall be assigned to a particular member, and given tags that describe what tools or skills are necessary to complete them.
+
+Members shall divide tasks in each milestone every week during the team meeting.
+
+### Communication Guidelines
+
+Members shall attempt to limit digital communication to a single Slack channel. This makes communication easily organized and searchable by all members.
+
 ## 6. Risk Analysis/Contingency Plan
 
 ## 7. Costs
+
+Costs for this project are negligible, but follow:
+
+- Domain: $10 (yearly fee)
+- DigitalOcean VPS: $30 (monthly fee of $5)
 
 ## 8. Timetable
 
@@ -32,6 +77,8 @@ Abstract (max 150 words, what why, how, so what)
 ## 11. Sources
 
 ## 12. Evaluation
+
+GitSubmit will be considered a successful project if the concept of providing academic features around the tool git, which is created for the corporate world, can be proven and usable. The highest form of success would be convincing major platforms such as GitHub Education and Atlassian that these features are worth implementing. However, another good measure of success would be having a small class utilize the tool for it's management of class projects and assignments.
 
 ## 13. Appendix
 
