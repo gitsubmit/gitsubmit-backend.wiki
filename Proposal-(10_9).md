@@ -1,7 +1,7 @@
 # GitSubmit
 Title: GitSubmit
 
-Team Members: [Add yourself here]
+Team Members: Tristan Duckworth, Spencer Hawkins, Son Pham, Konrad Ryce
 
 Abstract:
 Students often make it through their entire 4 years of undergrad CS without learning how to use source control tools. One possible reason this happens is that the workflow that comes with available revision control tools and platforms do not mesh well with the workflow of academia: professors need ways to keep students accountable that don’t fit into the corporate world and use cases.
@@ -20,9 +20,7 @@ GitSubmit aims to solve the problem that Computer Science undergrad students oft
 - GitBlit
 - Kallithea
 
-Many of these solutions are wonderful implementations of a git frontend, but completely fail to support any sort of academic use cases. Despite the existence of GitHub's Education "platform," they still only  
-
-## 1. Introduction (merge into previous)
+Many of these solutions are brilliant implementations of a git frontend, but completely fail to support any sort of academic use cases. For example, GitHub's Education "platform" only consists of a few documents detailing how to use Git, and the recently released GitHub Classroom fails to address the core issues of using Git in a classroom--in fact, they point out exactly those issues as caveats of using their platform [1]. 
 
 ## 2. Discussion
 
@@ -33,7 +31,10 @@ GitSubmit will utilize the following resources:
 ### People
 
 Four team members:
-(list)
+- Tristan Duckworth
+- Spencer Hawkins
+- Son Pham
+- Konrad Ryce
 
 ### Development machines
 
@@ -53,7 +54,27 @@ GitSubmit will be built using Python, which requires no specialized software.
 
 ## 4. Key Roles
 
+The team will follow an agile approach and use more fluid team roles, so that each of us gets a chance to learn about a field we may not have experience in, and also get a chance to mentor another in a rigor that we are experienced in. This means that in general, tasks will be distributed fairly evenly with regard to the area of expertise; however, the following key roles have been defined to generally note who will "advise" on what areas:
 
+Spencer Hawkins - Lead software design, Team management, Handler of all things bureaucratic
+Includes:
+- Defining tasks to be completed each week
+- Creating and submitting any class documents
+- Handling any resources required by the team (including GitHub repositories, VPS'es, etc)
+- General programming and development
+Tristan Duckworth - Lead database and server / backend developer
+Includes:
+- Designing and implementing database schemas, accesses
+- Designing and implementing user authentication methods
+- General programming and development
+Son Pham - Lead frontend, Materialize, and JS developer
+- Designing frontend resources
+- Implementing calls to API with Angular
+- General programming and development
+Konrad Ryce - Lead python / Flask developer
+- Designing flask / API resources
+- Implementing API's
+- General programming and development
 
 ## 5. Communication Plan
 
