@@ -22,7 +22,9 @@ GitSubmit aims to solve the problem that Computer Science undergrad students oft
 
 Many of these solutions are brilliant implementations of a git frontend, but completely fail to support any sort of academic use cases. For example, GitHub's Education "platform" only consists of a few documents detailing how to use Git, and the recently released GitHub Classroom fails to address the core issues of using Git in a classroom--in fact, they point out exactly those issues as caveats of using their platform [1]. 
 
-## 2. Discussion
+## 2. Discussion and Functional Requirements
+
+
 
 ## 3. Resources
 
@@ -97,7 +99,7 @@ Members shall attempt to limit digital communication to a single Slack channel. 
 
 Because of the team style, it will be simpler for the team to react in the event of something going wrong. For example, if a team member becomes unable to contribute, the other team members would simply reassign their tickets during the division of tickets each week.
 
-[more stuff about this] 
+Furthermore, because this project is a proof-of-concept and has no concrete "business value," failure is considered non-critical, both in terms of revenue and in terms of life. The risks associated with this project are very non-critical.
 
 ## 7. Costs
 
@@ -112,6 +114,14 @@ Costs for this project are negligible, but follow:
 
 ## 10. Contact Information
 
+Spencer Hawkins: sxh112430@utdallas.edu
+
+Tristan Duckworth: txd123130@utdallas.edu
+
+Konrad Ryce: kxr122130@utdallas.edu
+
+Son Pham: sxp115030@utdallas.edu
+
 ## 11. Sources
 
 [1] https://education.github.com/guide/assignments
@@ -121,6 +131,8 @@ Costs for this project are negligible, but follow:
 The development of GitSubmit will only be considered successful if the tool itself is functionally usable at the end of development.
 
 GitSubmit will be considered a successful project if the concept of providing academic features around the tool git, which is created for the corporate world, can be proven and usable. The highest form of success would be convincing major platforms such as GitHub Education and Atlassian that these features are worth implementing. However, another good measure of success would be having a small class utilize the tool for it's management of class projects and assignments.
+
+Test plans will be developed in-line with the tool, however, their functionality will be based heavily on the requirements listed in section 2.
 
 ## 13. Appendix
 
