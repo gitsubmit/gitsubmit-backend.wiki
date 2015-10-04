@@ -110,6 +110,34 @@ Costs for this project are negligible, but follow:
 
 ## 8. Timetable
 
+### Phase 1: Complete API
+
+All API endpoints should be defined and developed
+
+Due by: 10/13/15
+Est. work value: 40%
+
+### Phase 2: Complete Frontend Design and resources
+
+All frontend resources and assets (html, css, design) should be completed and live on CDN
+
+Due by: 10/27/15
+Est. work value: 40%
+
+### Phase 3: All frontend elements connected to API
+
+All frontend resources and assets should interact with API to complete functionality
+
+Due by: 11/10/15
+Est. work value: 15%
+
+### Phase 4: Functional testing
+
+All requirements should be covered by a functional robot test with similar phrasing. Extra credit: find an example classroom to attempt to use GitSubmit for a project.
+
+Due by: 11/17/15 (however, ongoing)
+Est. work value: 5%
+
 ## 9. Conclusion
 
 ## 10. Contact Information
