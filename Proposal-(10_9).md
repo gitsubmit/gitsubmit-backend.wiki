@@ -57,20 +57,21 @@ GitSubmit will be built using Python, which requires no specialized software.
 The team will follow an agile approach and use more fluid team roles, so that each of us gets a chance to learn about a field we may not have experience in, and also get a chance to mentor another in a rigor that we are experienced in. This means that in general, tasks will be distributed fairly evenly with regard to the area of expertise; however, the following key roles have been defined to generally note who will "advise" on what areas:
 
 Spencer Hawkins - Lead software design, Team management, Handler of all things bureaucratic
-Includes:
 - Defining tasks to be completed each week
 - Creating and submitting any class documents
 - Handling any resources required by the team (including GitHub repositories, VPS'es, etc)
 - General programming and development
+
 Tristan Duckworth - Lead database and server / backend developer
-Includes:
 - Designing and implementing database schemas, accesses
 - Designing and implementing user authentication methods
 - General programming and development
+
 Son Pham - Lead frontend, Materialize, and JS developer
 - Designing frontend resources
 - Implementing calls to API with Angular
 - General programming and development
+
 Konrad Ryce - Lead python / Flask developer
 - Designing flask / API resources
 - Implementing API's
