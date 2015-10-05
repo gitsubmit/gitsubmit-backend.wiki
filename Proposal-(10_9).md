@@ -153,6 +153,10 @@ Est. work value: 5%
 
 ## 9. Conclusion
 
+GitSubmit creates the potential for students to learn about and get real experience with source control tools and concepts, without sacrificing the features that professors require in order to safely manage student work. GitSubmit also raises important questions about why students are not learning these concepts in undergraduate programs, and why corporate git solutions do not offer better support to universities and class environments.
+
+Although GitSubmit may never reach full "scale," it is very plausible that it could be used in even some UTD classrooms. Ideally, this project will alert big players in the source control as a service industries, like GitHub and Atlassian, and in the end result in better tools for professors and students, and result in students being more prepared for their professional lives that will follow their academic ones.
+
 ## 10. Contact Information
 
 Spencer Hawkins: sxh112430@utdallas.edu
