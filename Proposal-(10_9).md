@@ -65,7 +65,7 @@ GitSubmit will reside at the domain "gitsubmit.com" which will be purchased from
 
 ### Software
 
-GitSubmit will be built using Python, which requires no specialized software.
+The development of GitSubmit requires no specialized software. Any software used by contributors that require licensing (IDE's, text editors, etc) shall use educational or personal licenses.
 
 ## 4. Key Roles
 
