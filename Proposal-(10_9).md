@@ -24,7 +24,20 @@ Many of these solutions are brilliant implementations of a git frontend, but com
 
 ## 2. Discussion and Functional Requirements
 
+### Methods and Tools
 
+GitSubmit shall be created in two parts:
+
+1. An API
+1. A "frontend" that consumes the API
+
+The API shall be created using Python and Flask [2] to create a RESTful-like programming over HTTP.
+
+The frontend shall be created using HTML5, and Angular.js [3].
+
+### Functional Requirements
+
+(insert contents of https://github.com/gitsubmit/gitsubmit-backend/wiki/Functional-Requirements/_edit )
 
 ## 3. Resources
 
@@ -153,6 +166,10 @@ Son Pham: sxp115030@utdallas.edu
 ## 11. Sources
 
 [1] https://education.github.com/guide/assignments
+
+[2] http://flask.pocoo.org/
+
+[3] https://angularjs.org/
 
 ## 12. Evaluation
 
