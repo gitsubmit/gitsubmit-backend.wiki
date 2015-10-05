@@ -163,15 +163,7 @@ Konrad Ryce: kxr122130@utdallas.edu
 
 Son Pham: sxp115030@utdallas.edu
 
-## 11. Sources
-
-[1] https://education.github.com/guide/assignments
-
-[2] http://flask.pocoo.org/
-
-[3] https://angularjs.org/
-
-## 12. Evaluation
+## 11. Evaluation
 
 The development of GitSubmit will only be considered successful if the tool itself is functionally usable at the end of development.
 
@@ -179,6 +171,26 @@ GitSubmit will be considered a successful project if the concept of providing ac
 
 Test plans will be developed in-line with the tool, however, their functionality will be based heavily on the requirements listed in section 2.
 
-## 13. Appendix
+## 12. Appendix
 
-## 14. Signatures
+[1] https://education.github.com/guide/assignments
+
+[2] http://flask.pocoo.org/
+
+[3] https://angularjs.org/
+
+## 13. Signatures
+
+In accordance with the process of the UTD Senior Design, the following members do sign this agreement:
+
+Spencer Hawkins
+
+Tristan Duckworth
+
+Son Pham
+
+Konrad Ryce
+
+And the following faculty mentor:
+
+Dr. Razo
