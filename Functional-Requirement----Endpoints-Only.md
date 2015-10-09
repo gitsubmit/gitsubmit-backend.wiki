@@ -40,6 +40,8 @@
 
 ***
 
+`api:/classes/`
+
 `api:/classes/<class_name>/projects`
 
 `api:/classes/<class_name>/owner`
