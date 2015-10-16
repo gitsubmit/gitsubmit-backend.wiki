@@ -25,7 +25,7 @@
 
 ***
 
-`api:/classes/<class_name>/projects/<project_name>/` {project_name: &lt;str&gt;, url_name: &lt;str&gt;, description: &lt;str&gt;, team_based: &lt;bool&gt;, max_members: &lt;int&gt;, due_date: &lt;str&gt;}
+`api:/classes/<class_name>/projects/` {project_name: &lt;str&gt;, url_name: &lt;str&gt;, description: &lt;str&gt;, team_based: &lt;bool&gt;, max_members: &lt;int&gt;, due_date: &lt;str&gt;}
 
 `api:/classes/<class_name>/projects/<project_name>/due_date` {date: &lt;date str&gt;}
 
