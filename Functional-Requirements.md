@@ -122,7 +122,7 @@ GitSubmit is a web-based git hosting tool that provides academic features for pr
 1. Professors shall be able to create "classes"
  - at `/classes/create/` and _POST_ `api:/classes/` {class_name: &lt;str&gt;, url_name: &lt;str&gt;, description: &lt;str&gt;}
 1. Professors shall be able to create "projects" inside classes they administer
- - at `/classes/<class_name>/projects/create/` and _POST_ `api:/classes/<class_name>/projects/<project_name>/` {project_name: &lt;str&gt;, url_name: &lt;str&gt;, description: &lt;str&gt;, team_based: &lt;bool&gt;, max_members: &lt;int&gt;, due_date: &lt;str&gt;}
+ - at `/classes/<class_name>/projects/create/` and _POST_ `api:/classes/<class_name>/projects/` {project_name: &lt;str&gt;, url_name: &lt;str&gt;, description: &lt;str&gt;, team_based: &lt;bool&gt;, max_members: &lt;int&gt;, due_date: &lt;str&gt;}
 1. Professors "dashboard" view should comprise of the following:
  - A list of classes they own or administer
  - A list of projects they own or manage
