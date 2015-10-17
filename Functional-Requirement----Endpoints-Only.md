@@ -13,7 +13,7 @@
 
 `api:/<username>/update_password/<temp_password_key>` {new_password: &lt;str&gt;}
 
-`api:/<username>/ssh_keys/` -> `{key_name: <str>, key_contents: <str>}`
+`api:/<username>/ssh_keys/` <- `{key_name: <str>, key_contents: <str>}`
 
 ***
 
