@@ -145,6 +145,17 @@ GitSubmit is a web-based git hosting tool that provides academic features for pr
 1. Submission repositories shall not accept pushes after their parent project's due date has expired
 1. (extra credit) Submission repositories shall only accept pushes after the due date to the "latework" branch
 
+## Git File API's
+1. Any view that displays a git repository will follow these urls:
+ - `api:/<prev_url>/source/<commit_hash_or_tag>/<filepath>`
+1. The API should automatically determine if the filepath exists
+1. If the filepath is a folder, the api will return a list of files or directories. The distinction between the two being if the filename ends in a / .
+ - `{"files": ["file1.txt", "folder1/".]}`
+1. If the filepath is a non-binary, the api will return the file's contents
+ - `{"contents": "<file contents>", "binary": False}`
+1. If the filepath is a binary file, the api will return the following
+- `{"contents": "File is binary", "binary": True}`
+
 ## Source Code Browser (SCB) Requirements
 1. SCB's shall only be viewable by users who are affiliated with the SCB's parent
  - For projects: students who are enrolled in parent class, or administering teachers
