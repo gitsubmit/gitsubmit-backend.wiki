@@ -78,4 +78,6 @@
 
 `/classes/<class_name>/projects/<project_name>/source/<commit_path>/<filepath>`
 
+`/<username>/submissions/<submission_name>/`
+
 `/<username>/submissions/<submission_name>/source/<commit_path>/<filepath>`
